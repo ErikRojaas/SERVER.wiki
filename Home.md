@@ -1,1 +1,1 @@
-Welcome to the SERVER wiki!
+Benvinguts a la nostra Wiki!
