@@ -1,8 +1,9 @@
-# PRIMER GRAFICO
+# PRIMER GRÁFICO
 ![](https://github.com/user-attachments/assets/c7762670-b466-4c20-93d5-9ae6d0edf9d0)
 
+Este es un posible gráfico de el tiempo promedio de servicio por cada més, esta medido en minutos, el periodo de actualización es mensual, cada més se hará la media del tiempo total. Los meses que superen o igualen el tiempo de servicio de 35 minutos, se mostrarán en rojo, para saber que meses ha ido peor el servicio y poder mejorar.
 
-FALTA POR DEFINIR
+Esto puede ayudar al negocio a mejorar el rendimiento y la organización de sus trabajadores, y poder tomar medidas para mejorar los meses que el servicio ha ido más lento. Con esto podría mejorar la satisfacción del cliente y no generar demasiadas esperas innecesarias.
 
 # SEGUNDO GRAFICO
 ![](https://github.com/user-attachments/assets/ea70a432-b93f-4ffb-b395-db971b7ed3c4)
