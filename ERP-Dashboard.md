@@ -1,5 +1,6 @@
 # PRIMER GRAFICO
-![](https://github.com/user-attachments/assets/c3cde555-f9e7-49b9-9455-24aa4fdf9b0a)
+![](https://github.com/user-attachments/assets/c7762670-b466-4c20-93d5-9ae6d0edf9d0)
+
 
 FALTA POR DEFINIR
 
